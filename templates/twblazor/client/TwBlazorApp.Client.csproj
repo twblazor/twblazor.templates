@@ -11,9 +11,9 @@
 
   <ItemGroup>
     <!--#if (UseNet10) -->
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.15" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.16" />
     <!--#else -->
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
     <!--#endif -->
     <PackageReference Include="twblazor" Version="3.7.2" />
   </ItemGroup>

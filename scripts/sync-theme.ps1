@@ -95,8 +95,9 @@ if ($content -notmatch '#if \(HasClient\)' -or $content -notmatch 'namespace TwB
 }
 
 $targetPath = [IO.Path]::GetFullPath($Target)
+# Git may check the file out with CRLF on Windows, so line endings are ignored in the comparison.
 $existing = if (Test-Path -LiteralPath $targetPath) {
-    [IO.File]::ReadAllText($targetPath)
+    [IO.File]::ReadAllText($targetPath) -replace "`r`n", "`n"
 }
 else {
     $null
