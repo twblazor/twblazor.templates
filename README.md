@@ -8,14 +8,29 @@ The templates share one set of pages and layouts across Server, WebAssembly and 
 
 ## Templates
 
-| Dashboard | &nbsp;Sidebar&nbsp; | &nbsp;Navbar&nbsp;&nbsp; | &nbsp;&nbsp;Blank&nbsp;&nbsp; |
-| --- | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/dashboard.png" alt="Dashboard template: sidebar, top bar, KPI cards and charts" width="200" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/dashboard.png) | [<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/sidebar.png" alt="Sidebar template: grouped navigation and a welcome page" width="200" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/sidebar.png) | [<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/navbar.png" alt="Navbar template: top navigation and a welcome page" width="200" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/navbar.png) | [<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/blank.png" alt="Blank template: a centered Hello world page with a link to the docs" width="200" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/blank.png) |
+### Dashboard
 
-- **dashboard**: a sidebar, a top bar, KPI cards, revenue/traffic/order charts, recent orders and activity.
-- **sidebar**: grouped sidebar navigation, a welcome and resources page, and a settings form.
-- **navbar**: a top navigation bar with the same welcome and settings pages.
-- **blank**: a centered Hello world page with a link to the twblazor docs.
+A sidebar, a top bar, KPI cards, revenue/traffic/order charts, recent orders and activity.
+
+[<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/dashboard.png" alt="Dashboard template: sidebar, top bar, KPI cards and charts" width="600" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/dashboard.png)
+
+### Sidebar
+
+Grouped sidebar navigation, a welcome and resources page, and a settings form.
+
+[<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/sidebar.png" alt="Sidebar template: grouped navigation and a welcome page" width="600" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/sidebar.png)
+
+### Navbar
+
+A top navigation bar with the same welcome and settings pages.
+
+[<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/navbar.png" alt="Navbar template: top navigation and a welcome page" width="600" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/navbar.png)
+
+### Blank
+
+A centered Hello world page with a link to the twblazor docs.
+
+[<img src="https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/blank.png" alt="Blank template: a centered Hello world page with a link to the docs" width="600" />](https://raw.githubusercontent.com/twblazor/twblazor.templates/main/images/templates/blank.png)
 
 Every layout includes `TwToastProvider` and `TwDialogProvider`, light and dark mode classes, and a 404 page.
 
